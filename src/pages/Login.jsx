@@ -44,15 +44,15 @@ const Login = () => {
           icon={Stethoscope}
           description="Clinical review, AI expert notes, and patient escalation management."
           colorClass="bg-[#0EA5E9]"
-          onClick={() => navigate('/doctor')}
+          onClick={() => navigate('/doctor/onboarding')}
         />
         <RoleCard 
           role="nurse"
           title="Nurse"
           icon={Activity}
-          description="Triage queue management, vital monitoring, and clinical workflow."
+          description="Clinical triage, monitoring, and specialized clinical workflow."
           colorClass="bg-[#6366F1]"
-          onClick={() => navigate('/nurse')}
+          onClick={() => navigate('/cro')}
         />
         <RoleCard 
           role="frontdesk"

@@ -15,9 +15,10 @@ const Sidebar = () => {
   const navigate = useNavigate();
   const navItems = [
     { name: 'Dashboard', path: '/doctor', icon: LayoutDashboard },
-    { name: 'Appointments', path: '/nurse', icon: Calendar },
+    { name: 'Appointments', path: '/cro', icon: Calendar },
     { name: 'Patients', path: '/frontdesk', icon: Users },
     { name: 'Patient Summaries', path: '/summaries', icon: FileText },
+    { name: 'Messaging', path: '/messaging', icon: MessageCircle },
   ];
 
   return (
@@ -73,10 +74,10 @@ const TopBar = () => {
       </div>
 
       <div className="flex items-center gap-3 cursor-pointer hover:bg-slate-50 p-1.5 rounded-lg transition-colors">
-        <div className="w-8 h-8 rounded-full bg-primary-light text-primary flex items-center justify-center text-xs font-bold">DR</div>
+        <div className="w-8 h-8 rounded-full bg-primary-light text-primary flex items-center justify-center text-xs font-bold">ST</div>
         <div className="text-left">
-          <p className="text-[13px] font-bold text-text-primary leading-none">Doctor</p>
-          <p className="text-[11px] text-text-secondary font-medium mt-0.5">Main Terminal</p>
+          <p className="text-[13px] font-bold text-text-primary leading-none">Clinical Staff</p>
+          <p className="text-[11px] text-text-secondary font-medium mt-0.5">JanmaSethu Terminal</p>
         </div>
         <ChevronDown size={14} className="text-text-secondary ml-1" />
       </div>

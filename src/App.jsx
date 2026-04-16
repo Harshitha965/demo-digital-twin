@@ -4,7 +4,9 @@ import Shell from './components/Shell';
 import FrontDesk from './pages/FrontDesk';
 import Nurse from './pages/Nurse';
 import Doctor from './pages/Doctor';
+import DoctorOnboarding from './pages/DoctorOnboarding';
 import PatientSummaries from './pages/PatientSummaries';
+import Messaging from './pages/Messaging';
 
 import Login from './pages/Login';
 
@@ -13,11 +15,13 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Login />} />
+        <Route path="/doctor/onboarding" element={<DoctorOnboarding />} />
         <Route element={<Shell />}>
           <Route path="frontdesk" element={<FrontDesk />} />
-          <Route path="nurse" element={<Nurse />} />
+          <Route path="cro" element={<Nurse />} />
           <Route path="doctor" element={<Doctor />} />
           <Route path="summaries" element={<PatientSummaries />} />
+          <Route path="messaging" element={<Messaging />} />
         </Route>
       </Routes>
     </BrowserRouter>
